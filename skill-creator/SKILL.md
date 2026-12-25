@@ -35,9 +35,9 @@ Use `update_steps` to track the stages of the loop so no step (especially valida
 
 Skills placed under these paths are discovered automatically by Antigravity with zero extra configuration:
 
-- **Workspace skill** (default, version-controlled with the project): `.agents/skills/<skill-name>/SKILL.md`
-- **Cross-agent user-level skill** (recommended for global reuse across Antigravity and other agents): `~/.agents/skills/<skill-name>/SKILL.md` (registered in `~/.gemini/config/skills.json`)
-- **Antigravity-only global skill**: `~/.gemini/config/skills/<skill-name>/SKILL.md`
+- **Workspace skill** (default for project-specific skills, version-controlled with the project): `.agents/skills/<skill-name>/SKILL.md`
+- **Cross-agent user-level / global skill** (preferred for all user-level/global skills): `~/.agents/skills/<skill-name>/SKILL.md` (registered in `~/.gemini/config/skills.json`). After installing or updating a global skill here, update `~/.agents/skills/README.md` (`## <skill-name>` with source URL if downloaded, or short description if authored/modified by the user), then `git add`, `git commit`, and `git push` `~/.agents/skills/` to `origin main` (`git@github.com:SteveXFLiu/skills-global.git`).
+- **Antigravity-only global skill** (only if explicitly requested): `~/.gemini/config/skills/<skill-name>/SKILL.md`
 
 Key Antigravity mechanics used by this skill:
 
